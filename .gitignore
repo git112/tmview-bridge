@@ -1,0 +1,6 @@
+.env
+package/
+*.zip
+__pycache__/
+*.pyc
+proxies.raw

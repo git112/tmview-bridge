@@ -1,0 +1,36 @@
+{
+  "query": "nike",
+  "page": 1,
+  "total_results": 15989,
+  "count": 30,
+  "results": [
+    {
+      "name": "NIKE",
+      "office": "CR",
+      "status": "Registered",
+      "application_number": "2002-000163",
+      "nice_classes": [
+        9
+      ],
+      "applicant": "NIKE INNOVATE C.V.",
+      "application_date": "2002-01-10",
+      "st13": "CR500002002000163",
+      "source_url": "https://www.tmdn.org/tmdsview-cdc/trademark/data/CR500002002000163"
+    },
+    {
+      "name": "NIKE",
+      "office": "AR",
+      "status": "Ended",
+      "application_number": "1754706",
+      "nice_classes": [
+        18
+      ],
+      "applicant": "NIKE INTERNATIONAL LTD, %",
+      "application_date": "1990-07-06",
+      "st13": "AR500000001754706",
+      "source_url": "https://www.tmdn.org/tmdsview-cdc/trademark/data/AR500000001754706"
+    }
+  ],
+  "egress_ip": "23.27.208.120",
+  "fetched_live_at": "2026-12-02T15:42:57.051072+00:00"
+}
