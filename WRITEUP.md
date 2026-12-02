@@ -1,7 +1,7 @@
 # TMview Live Data Bridge — Write-up
 
 **Live:** `https://21f9vjlnyl.execute-api.ap-south-1.amazonaws.com/search?q=nike&page=1` ·
-`https://21f9vjlnyl.execute-api.ap-south-1.amazonaws.com/health` · **Code:** TODO GitHub link
+`https://21f9vjlnyl.execute-api.ap-south-1.amazonaws.com/health` · **Code:** https://github.com/git112/tmview-bridge
 
 ## a. Finding the data endpoint
 
